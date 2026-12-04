@@ -59,6 +59,20 @@ export const projects = [
     demo: "https://bunga-sky-proyek-analisis-data-ecomme-dashboarddashboard-h9nlpm.streamlit.app",
   },
   {
+    title: "Bank Transaction Analysis",
+    description:
+      "Analisis data transaksi perbankan: segmentasi nasabah dengan K-Means Clustering (Silhouette Score 0,572, divisualisasikan dengan PCA), dilanjutkan klasifikasi transaksi menggunakan Decision Tree dan Random Forest dengan hyperparameter tuning.",
+    tags: ["Python", "Scikit-learn", "K-Means", "PCA"],
+    github: "https://github.com/bunga-sky/Bank-Transaction-Analysis",
+  },
+  {
+    title: "Probability, Naive Bayes & A/B Testing",
+    description:
+      "Eksplorasi distribusi probabilitas, klasifikasi Naive Bayes, sistem rekomendasi, dan A/B testing dengan implementasi Python, sebagai studi kasus dari kelas Belajar Matematika untuk Data Science.",
+    tags: ["Python", "Statistics", "A/B Testing", "Naive Bayes"],
+    github: "https://github.com/bunga-sky/probability-naive-bayes-ab-testing",
+  },
+  {
     title: "Iris EDA Analysis",
     description:
       "Analisis eksplorasi data pada dataset Iris untuk memahami sebaran fitur dan hubungan antar spesies bunga.",
@@ -95,6 +109,12 @@ export const certificates = [
     date: "Nov 2025",
     image: "/certificates/gematik.jpg",
     award: true,
+  },
+  {
+    title: "Belajar Matematika untuk Data Science",
+    date: "Nov 2026",
+    image: "/certificates/matematika-data-science.jpg",
+    url: "https://www.dicoding.com/certificates/0LZ0J5GJQX65",
   },
   {
     title: "Belajar Fundamental Analisis Data",
